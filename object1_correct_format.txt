@@ -1,0 +1,2 @@
+object_name,visota,adres,interest,description
+"Маяк забытых карт","12 м","Europe Square, Batumi, Georgia",2,"Вымышленный старинный маяк для проверки поиска и отображения находок на карте."
